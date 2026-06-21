@@ -1,0 +1,519 @@
+{
+  "metadata": {
+    "title": "Sanatav Remedies - Test Title",
+    "description": "Sanatav Remedies researches, develops, and delivers high-quality, life-saving medicines and healthcare solutions globally. Committed to quality, innovation, and WHO-GMP standards."
+  },
+  "productsPage": {
+    "tag": "Sanatav Therapeutics",
+    "title": "Our Pharmaceutical Catalog",
+    "description": "Browse through our portfolio of life-saving medicines and wellness formulations. All products are manufactured in compliance with international FDA and WHO-GMP regulations."
+  },
+  "navbar": {
+    "logo": {
+      "src": "/images/logo.png",
+      "alt": "Sanatav Remedies Logo"
+    },
+    "links": [
+      {
+        "name": "Home",
+        "href": "/"
+      },
+      {
+        "name": "Products",
+        "href": "/products"
+      },
+      {
+        "name": "About Us",
+        "href": "/about"
+      },
+      {
+        "name": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "cta": {
+      "text": "Get in Touch",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "logo": {
+      "src": "/images/logo.png",
+      "alt": "Sanatav Remedies Logo"
+    },
+    "tagline": "Sanatav Remedies is a leading global pharmaceutical manufacturer dedicated to researching, developing, and formulating high-quality life-saving medicines and therapeutic solutions.",
+    "badges": [
+      "FDA Registered",
+      "EU-GMP Compliant"
+    ],
+    "qualityBanners": [
+      {
+        "title": "WHO-GMP Certified",
+        "desc": "Adhering to strict international quality standards."
+      },
+      {
+        "title": "ISO 9001:2015 Standard",
+        "desc": "Quality management systems globally recognized."
+      },
+      {
+        "title": "Global Logistics",
+        "desc": "Secure, temperature-controlled worldwide shipping."
+      }
+    ],
+    "quickLinks": {
+      "title": "Quick Links",
+      "links": [
+        {
+          "name": "Home Page",
+          "href": "/"
+        },
+        {
+          "name": "Pharmaceutical Products",
+          "href": "/products"
+        },
+        {
+          "name": "About Our Company",
+          "href": "/about"
+        },
+        {
+          "name": "Contact & Inquiries",
+          "href": "/contact"
+        }
+      ]
+    },
+    "contactInfo": {
+      "title": "Corporate Headquarters",
+      "address": "104 Medical Plaza, Innovation District, BioTech Park, NY 10016, USA",
+      "phone": "+1 (800) 555-REMEDY",
+      "email": "contact@sanatavremedies.com"
+    },
+    "copyright": "Sanatav Remedies Inc. All rights reserved.",
+    "bottomLinks": [
+      {
+        "name": "Privacy Policy",
+        "href": "#"
+      },
+      {
+        "name": "Terms of Service",
+        "href": "#"
+      },
+      {
+        "name": "Pharmacovigilance Statement",
+        "href": "#"
+      }
+    ]
+  },
+  "home": {
+    "heroSlides": [
+      {
+        "img": "/images/sanatav1.jpeg",
+        "tag": "Formulations Excellence",
+        "title": "Pure Chemistry. Better Care.",
+        "desc": "WHO-GMP compliant manufacturing delivering high-efficacy therapeutics globally."
+      },
+      {
+        "img": "/images/sanatav2.jpeg",
+        "tag": "Scientific Frontiers",
+        "title": "Advanced Molecular R&D",
+        "desc": "Bioavailability and solubility research targeting patient-first clinical outcomes."
+      },
+      {
+        "img": "/images/sanatav3.jpeg",
+        "tag": "Formulations Excellence",
+        "title": "Pioneering Pharma Solutions",
+        "desc": "Active temperature-controlled logistics exporting to over 50 countries."
+      }
+    ],
+    "welcome": {
+      "tag": "Welcome to Sanatav",
+      "title": "Pioneering Pharma Solutions",
+      "desc": "Sanatav Remedies is globally recognized for formulating and distributing pure, high-quality, life-saving medicines under strict international standards.",
+      "stats": [
+        {
+          "value": "20+",
+          "label": "Years R&D"
+        },
+        {
+          "value": "99.8%",
+          "label": "Purity Index"
+        },
+        {
+          "value": "50+",
+          "label": "Export Hubs"
+        }
+      ]
+    },
+    "productsCarousel": {
+      "tag": "Therapeutics Directory",
+      "title": "Our Formulations Catalog"
+    }
+  },
+  "about": {
+    "header": {
+      "tag": "Who We Are",
+      "title": "Science for Restoration. Quality for Longevity.",
+      "desc1": "Founded with the mission of manufacturing medicines of uncompromising quality, Sanatav Remedies has grown into a trusted pharmaceutical partner. We operate multiple advanced manufacturing blocks specializing in cardiovascular, anti-diabetic, neurology, and gastrointestinal therapeutics.",
+      "desc2": "Our research team collaborates with leading universities and clinical research organizations (CROs) to formulate drugs that show superior bioavailability, simplified dosage administration, and fewer side effects.",
+      "stats": [
+        "20+ Years Research",
+        "WHO-GMP Certified",
+        "50+ Export Portals"
+      ]
+    },
+    "milestones": {
+      "title": "Corporate Milestones",
+      "list": [
+        {
+          "year": "2006",
+          "title": "Foundation",
+          "desc": "Established first formulation research lab in New York."
+        },
+        {
+          "year": "2012",
+          "title": "WHO-GMP Compliance",
+          "desc": "Commissioned state-of-the-art manufacturing plant, certified for export."
+        },
+        {
+          "year": "2020",
+          "title": "Global Logistics Expansion",
+          "desc": "Connected 50+ international distributors via cold-chain tracking."
+        }
+      ]
+    },
+    "pillars": [
+      {
+        "title": "Our Mission",
+        "desc": "To research, formulate, and deliver accessible, high-potency therapeutics that restore patient health and empower clinical care providers worldwide.",
+        "color": "from-blue-600 to-blue-500"
+      },
+      {
+        "title": "Our Vision",
+        "desc": "To establish a global standard in pharmaceutical integrity, recognized as the most trusted partner in clinical formulation and healthcare safety.",
+        "color": "from-sky-600 to-sky-500"
+      }
+    ],
+    "certifications": {
+      "tag": "Regulatory Audits & Compliance",
+      "title": "Certifications & Standards",
+      "subtitle": "We understand that safety is paramount. Our chemical formulations and syntheses are regularly audited by international regulatory boards to guarantee consistent compliance.",
+      "list": [
+        {
+          "name": "WHO-GMP Certification",
+          "authority": "World Health Organization Good Manufacturing Practices",
+          "year": "Certified since 2012",
+          "desc": "Regular international audits validate our batch processing cleanliness, document trails, and API storage parameters."
+        },
+        {
+          "name": "ISO 9001:2015 Standard",
+          "authority": "International Quality Management Systems",
+          "year": "Certified since 2015",
+          "desc": "Certified frameworks for chemical analysis, logistics coordination, and administrative product traceability."
+        },
+        {
+          "name": "FDA Registration",
+          "authority": "U.S. Food and Drug Administration Facility Listing",
+          "year": "Registered",
+          "desc": "Complies with active clinical manufacturing regulations and drug master file procedures."
+        },
+        {
+          "name": "ISO 14001:2015 Standard",
+          "authority": "Environmental Quality Management",
+          "year": "Certified since 2018",
+          "desc": "Ensures pharmaceutical synthetic waste and energy utilization minimize carbon footprint."
+        }
+      ]
+    },
+    "team": {
+      "tag": "Medical Advisory Board",
+      "title": "Our Leadership & Scientific Panel",
+      "desc": "Meet the pharmacologists, regulatory experts, and medical professionals steering Sanatav Remedies towards safe, clinical innovations.",
+      "list": [
+        {
+          "name": "Dr. Arthur Pendelton",
+          "role": "Chief Scientific Officer (CSO)",
+          "deg": "Ph.D. in Molecular Pharmacology, Harvard University",
+          "desc": "Directs our core research facility, focusing on drug solubility, crystallization, and next-generation clinical trials.",
+          "initials": "AP",
+          "bg": "bg-blue-600/10 text-blue-700 border-blue-200"
+        },
+        {
+          "name": "Sarah Jenkins, R.Ph.",
+          "role": "VP of Quality Assurance & Compliance",
+          "deg": "M.S. in Pharmaceutical Chemistry, Oxford",
+          "desc": "Supervises our raw API intake verification, batch validation protocols, and WHO-GMP audit readiness.",
+          "initials": "SJ",
+          "bg": "bg-teal-650/10 text-teal-700 border-teal-200"
+        },
+        {
+          "name": "Dr. Rajiv Mehta",
+          "role": "Director of Pharmacovigilance & Clinical Safety",
+          "deg": "M.D. in Cardiology, Johns Hopkins University",
+          "desc": "Manages drug post-market surveillance, adverse effect logging, and patient-first safety advisory boards.",
+          "initials": "RM",
+          "bg": "bg-indigo-600/10 text-indigo-700 border-indigo-200"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "header": {
+      "tag": "Partner with Us",
+      "title": "Contact & Inquiries",
+      "desc": "Reach out to our administrative, procurement, or scientific teams. Submit your business inquiry below, and a division representative will follow up within 12 hours."
+    },
+    "form": {
+      "title": "Submit a Professional Inquiry",
+      "successTitle": "Inquiry Logged Successfully",
+      "successDesc": "Thank you for contacting Sanatav Remedies. Your query has been forwarded to the selected division. A response will be sent to your email within 12 business hours.",
+      "divisions": [
+        "General Inquiry",
+        "Clinical Research Partnerships",
+        "Global Distribution & Supply",
+        "Contract Manufacturing (CDMO)",
+        "Pharmacovigilance & Drug Safety"
+      ]
+    },
+    "coordinates": [
+      {
+        "title": "Direct Phone",
+        "value": "+1 (800) 555-REMEDY",
+        "type": "phone"
+      },
+      {
+        "title": "Direct Email",
+        "value": "contact@sanatav.com",
+        "type": "email"
+      },
+      {
+        "title": "Corporate HQ",
+        "value": "104 Medical Plaza, BioTech Park, NY 10016",
+        "type": "text"
+      },
+      {
+        "title": "Working Hours",
+        "value": "Mon - Fri: 8 AM - 5 PM EST",
+        "type": "text"
+      }
+    ],
+    "map": {
+      "title": "R&D and Logistics Site Map",
+      "badge": "Visitor Parking Available",
+      "legend": "104 Medical Plaza (R&D Block)"
+    }
+  },
+  "products": [
+    {
+      "id": "cardiovastin",
+      "name": "CardioVastin",
+      "genericName": "Atorvastatin Calcium (20mg)",
+      "category": "Cardiovascular",
+      "shortDescription": "A highly effective lipid-lowering agent designed to reduce LDL cholesterol and triglycerides while increasing HDL cholesterol.",
+      "description": "CardioVastin is a selective, competitive inhibitor of HMG-CoA reductase, the rate-limiting enzyme that converts 3-hydroxy-3-methylglutaryl-coenzyme A to mevalonate, a precursor of sterols, including cholesterol. Clinical trials show a significant reduction in cardiovascular events, risk of stroke, and myocardial infarction. It is synthesized under strict WHO-GMP conditions to ensure ultra-high purity and bioavailability.",
+      "ingredients": [
+        "Atorvastatin Calcium (20mg) - Active Pharmaceutical Ingredient",
+        "Calcium Carbonate USP",
+        "Microcrystalline Cellulose NF",
+        "Lactose Monohydrate NF",
+        "Croscarmellose Sodium NF",
+        "Polysorbate 80 NF",
+        "Magnesium Stearate NF"
+      ],
+      "dosage": "For oral administration. The typical starting dose is 10mg or 20mg once daily, taken at any time of day, with or without food. Dosage should be individualized according to patient characteristics and therapeutic goals, up to a maximum of 80mg per day under strict supervision.",
+      "packaging": "Alu-Alu blister pack of 10 tablets. Cartons contain 3 blisters (30 tablets total) with detailed patient leaflet insert.",
+      "safetyInfo": [
+        "Contraindicated in patients with active liver disease or unexplained persistent elevations of serum transaminases.",
+        "Not recommended for pregnant or lactating women.",
+        "Avoid concurrent intake of large quantities of grapefruit juice (exceeding 1.2 liters daily).",
+        "Report any unexplained muscle pain, tenderness, or weakness immediately to your physician, particularly if accompanied by malaise or fever."
+      ],
+      "specifications": {
+        "chemicalClass": "Synthetic lipid-regulating agent (HMG-CoA Reductase Inhibitor)",
+        "routeOfAdministration": "Oral",
+        "storage": "Store at 20°C to 25°C (68°F to 77°F). Protect from moisture and excessive heat.",
+        "regulatoryStatus": "Prescription Only Medicine (POM)"
+      },
+      "colorTheme": {
+        "primary": "from-blue-600 to-sky-500",
+        "secondary": "bg-blue-50 text-blue-700 border-blue-150",
+        "bg": "bg-blue-50/30",
+        "text": "text-blue-900"
+      }
+    },
+    {
+      "id": "glucomed",
+      "name": "GlucoMed XR",
+      "genericName": "Metformin Hydrochloride Extended-Release (500mg)",
+      "category": "Anti-Diabetic",
+      "shortDescription": "First-line oral antihyperglycemic medication formulated for extended release to improve glycemic control in type 2 diabetes mellitus.",
+      "description": "GlucoMed XR contains metformin hydrochloride in an extended-release matrix system. It works by reducing hepatic glucose production, decreasing intestinal absorption of glucose, and improving insulin sensitivity by increasing peripheral glucose uptake and utilization. The extended-release formulation provides stable plasma concentrations, minimizing gastrointestinal side effects compared to immediate-release formulations.",
+      "ingredients": [
+        "Metformin Hydrochloride (500mg) - Active Pharmaceutical Ingredient",
+        "Sodium Carboxymethylcellulose USP",
+        "Hydroxypropyl Methylcellulose USP",
+        "Microcrystalline Cellulose",
+        "Magnesium Stearate"
+      ],
+      "dosage": "To be swallowed whole with the evening meal. The starting dose is one tablet (500mg) once daily, which can be titrated in increments of 500mg weekly, up to a maximum of 2,000mg once daily, depending on blood glucose response.",
+      "packaging": "PVC/PVdC-Aluminum blister packs. Available in boxes of 60 extended-release tablets (6 blisters of 10 tablets).",
+      "safetyInfo": [
+        "Contraindicated in patients with severe renal impairment (eGFR below 30 mL/min/1.73m²).",
+        "Risk of lactic acidosis, a rare but serious metabolic complication. Risk increases with renal impairment, excessive alcohol consumption, and hepatic insufficiency.",
+        "Discontinue use at the time of or prior to iodinated contrast imaging procedures and withhold for 48 hours post-procedure."
+      ],
+      "specifications": {
+        "chemicalClass": "Biguanide antihyperglycemic agent",
+        "routeOfAdministration": "Oral",
+        "storage": "Store below 30°C (86°F). Store in the original package to protect from light and moisture.",
+        "regulatoryStatus": "Prescription Only Medicine (POM)"
+      },
+      "colorTheme": {
+        "primary": "from-teal-600 to-emerald-500",
+        "secondary": "bg-teal-50 text-teal-700 border-teal-150",
+        "bg": "bg-teal-50/30",
+        "text": "text-teal-900"
+      }
+    },
+    {
+      "id": "zithromaxen",
+      "name": "Zithromaxen",
+      "genericName": "Azithromycin Dihydrate (500mg)",
+      "category": "Anti-Infective",
+      "shortDescription": "Broad-spectrum macrolide antibiotic for the treatment of mild-to-moderate respiratory, dermatological, and urogenital bacterial infections.",
+      "description": "Zithromaxen (Azithromycin) is a subclass of macrolide antibiotics, chemically derived from erythromycin. It acts by binding to the 50S ribosomal subunit of susceptible microorganisms, thereby interfering with microbial protein synthesis. It features excellent tissue penetration and a prolonged terminal half-life, allowing for short-course 3-day or 5-day dosing regimens.",
+      "ingredients": [
+        "Azithromycin Dihydrate equivalent to 500mg Azithromycin - Active Ingredient",
+        "Anhydrous Dibasic Calcium Phosphate",
+        "Pregelatinized Starch",
+        "Croscarmellose Sodium",
+        "Sodium Lauryl Sulfate",
+        "Titanium Dioxide"
+      ],
+      "dosage": "Typically administered as 500mg (1 tablet) once daily for 3 consecutive days, or as a 5-day regimen beginning with 500mg on Day 1 followed by 250mg daily on Days 2 through 5. Administer at least 1 hour before or 2 hours after meals.",
+      "packaging": "Aluminum-PVC blister pack of 3 tablets. Cartons contain 1 blister pack (3 tablets) or 2 blister packs (6 tablets).",
+      "safetyInfo": [
+        "Contraindicated in patients with known hypersensitivity to azithromycin, erythromycin, or any macrolide antibiotic.",
+        "Use with caution in patients with predispositions to cardiac arrhythmias, as macrolides can prolong the QT interval.",
+        "Clostridioides difficile-associated diarrhea (CDAD) has been reported with nearly all systemic antibacterial agents."
+      ],
+      "specifications": {
+        "chemicalClass": "Azalide (Macrolide subclass) Antibacterial",
+        "routeOfAdministration": "Oral",
+        "storage": "Store below 25°C (77°F). Store in dry conditions.",
+        "regulatoryStatus": "Prescription Only Medicine (POM)"
+      },
+      "colorTheme": {
+        "primary": "from-indigo-600 to-indigo-400",
+        "secondary": "bg-indigo-50 text-indigo-700 border-indigo-150",
+        "bg": "bg-indigo-50/30",
+        "text": "text-indigo-900"
+      }
+    },
+    {
+      "id": "gastromep",
+      "name": "Gastromep",
+      "genericName": "Omeprazole Delayed-Release (20mg)",
+      "category": "Gastrointestinal",
+      "shortDescription": "Proton pump inhibitor designed to suppress gastric acid secretion for the treatment of GERD, peptic ulcers, and erosive esophagitis.",
+      "description": "Gastromep is a delayed-release formulation of Omeprazole, an antisecretory compound. It is a specific inhibitor of the gastric H+/K+-ATPase enzyme system (the proton pump) at the secretory surface of the gastric parietal cell. By blocking the final step of acid production, it effectively raises gastric pH and promotes mucosal healing in acid-related disorders.",
+      "ingredients": [
+        "Omeprazole (20mg) in enteric-coated granules - Active Ingredient",
+        "Mannitol USP",
+        "Sodium Lauryl Sulfate NF",
+        "Disodium Hydrogen Phosphate",
+        "Calcium Carbonate",
+        "Hypromellose",
+        "Methacrylic Acid Copolymer Dispersion"
+      ],
+      "dosage": "Recommended dose is 20mg once daily, taken 30 to 60 minutes before breakfast. For severe erosive esophagitis, the dose may be increased to 40mg daily for 4 to 8 weeks as determined by a physician.",
+      "packaging": "High-density polyethylene (HDPE) bottles of 30 delayed-release capsules with child-resistant caps and silica gel desiccant.",
+      "safetyInfo": [
+        "May mask symptoms of gastric malignancy. Diagnostic evaluation should be performed prior to treatment in symptomatic adults.",
+        "Long-term daily treatment (e.g., >3 years) may lead to malabsorption of Vitamin B-12).",
+        "Concomitant use of Omeprazole with Clopidogrel should be avoided due to competitive CYP2C19 metabolism."
+      ],
+      "specifications": {
+        "chemicalClass": "Substituted benzimidazole (Proton Pump Inhibitor)",
+        "routeOfAdministration": "Oral (Capsule)",
+        "storage": "Store in a tightly closed container at 15°C to 30°C (59°F to 86°F), protected from light and moisture.",
+        "regulatoryStatus": "Over-the-Counter / Prescription (Rx/OTC)"
+      },
+      "colorTheme": {
+        "primary": "from-cyan-600 to-cyan-400",
+        "secondary": "bg-cyan-50 text-cyan-700 border-cyan-150",
+        "bg": "bg-cyan-55/30",
+        "text": "text-cyan-900"
+      }
+    },
+    {
+      "id": "neurogabal",
+      "name": "NeuroGabal",
+      "genericName": "Pregabalin (75mg)",
+      "category": "Neurology",
+      "shortDescription": "GABA analogue indicated for neuropathic pain management, fibromyalgia, and as adjunctive therapy for partial onset seizures.",
+      "description": "NeuroGabal is a gabapentinoid that binds to the alpha-2-delta (α2-δ) subunit of voltage-gated calcium channels in central nervous system tissues. This binding decreases calcium influx at nerve terminals, reducing the release of several excitatory neurotransmitters (including glutamate, norepinephrine, and substance P), thereby exerting analgesic, anxiolytic, and anticonvulsant effects.",
+      "ingredients": [
+        "Pregabalin (75mg) - Active Pharmaceutical Ingredient",
+        "Lactose Monohydrate",
+        "Maize Starch",
+        "Talc USP",
+        "Gelatin",
+        "Titanium Dioxide"
+      ],
+      "dosage": "May be taken with or without food. The standard dosage begins at 75mg twice daily (150mg/day). Based on patient response and tolerability, dose may be increased to 150mg twice daily (300mg/day) within one week, up to a maximum of 600mg/day.",
+      "packaging": "Alu-PVC blister pack of 14 capsules. Available in cartons containing 28 or 56 capsules.",
+      "safetyInfo": [
+        "May cause somnolence, dizziness, and peripheral edema. Caution should be exercised when driving or operating heavy machinery.",
+        "Withdrawal symptoms (insomnia, headache, nausea, anxiety) may occur if discontinued abruptly. Taper over at least 1 week.",
+        "Use with caution in patients with congestive heart failure due to risk of fluid retention."
+      ],
+      "specifications": {
+        "chemicalClass": "Gamma-aminobutyric acid (GABA) analogue",
+        "routeOfAdministration": "Oral (Capsule)",
+        "storage": "Store at 25°C (77°F); excursions permitted to 15°C-30°C. Keep out of reach of children.",
+        "regulatoryStatus": "Controlled Substance / Prescription Only"
+      },
+      "colorTheme": {
+        "primary": "from-purple-600 to-purple-400",
+        "secondary": "bg-purple-50 text-purple-700 border-purple-150",
+        "bg": "bg-purple-55/30",
+        "text": "text-purple-900"
+      }
+    },
+    {
+      "id": "immunovita",
+      "name": "ImmunoVita",
+      "genericName": "Ascorbic Acid (500mg) & Zinc Sulfate (10mg)",
+      "category": "Wellness & Nutrition",
+      "shortDescription": "Synergistic antioxidant formula to support cell-mediated immunity, collagen synthesis, and systemic defense against oxidative stress.",
+      "description": "ImmunoVita combines High-Potency Vitamin C (Ascorbic Acid) and Zinc, two essential micronutrients that play vital roles in immune function. Vitamin C acts as a powerful antioxidant, protecting cells from free-radical damage, and supports white blood cell production. Zinc is critical for immune cell development, DNA synthesis, and wound healing, acting as an enzyme cofactor in hundreds of biochemical reactions.",
+      "ingredients": [
+        "Ascorbic Acid (500mg) - Active Pharmaceutical Ingredient",
+        "Zinc Sulfate Monohydrate (equivalent to 10mg elemental Zinc) - Active Ingredient",
+        "Sodium Ascorbate",
+        "Sorbitol",
+        "Aspartame",
+        "Natural Orange Flavoring",
+        "Sunset Yellow FCF"
+      ],
+      "dosage": "For adults and children over 12 years: Chew or dissolve one tablet in the mouth daily, preferably after a meal, or as directed by a healthcare professional.",
+      "packaging": "Polyethylene tube of 20 chewable orange-flavored tablets. Double pack contains 40 tablets.",
+      "safetyInfo": [
+        "Do not exceed the recommended daily dose. High doses of Vitamin C may cause mild gastrointestinal disturbances in sensitive individuals.",
+        "Contains a source of phenylalanine (aspartame); contraindicated in patients with phenylketonuria (PKU).",
+        "Consult a healthcare professional prior to use if pregnant, lactating, or taking concurrent medications."
+      ],
+      "specifications": {
+        "chemicalClass": "Vitamin and Mineral Combination",
+        "routeOfAdministration": "Oral (Chewable)",
+        "storage": "Store below 25°C (77°F) in a dry place. Keep tube tightly closed to protect from moisture.",
+        "regulatoryStatus": "Nutritional Supplement / OTC"
+      },
+      "colorTheme": {
+        "primary": "from-amber-500 to-orange-400",
+        "secondary": "bg-amber-50 text-amber-700 border-amber-150",
+        "bg": "bg-amber-55/30",
+        "text": "text-amber-900"
+      }
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffcf8; /* Light warm cream page background */
+  --foreground: #3e2723; /* Dark warm cocoa for premium readability and warm contrast */
+  --accent: #4fc3f7; /* Light blue shade */
+  --accent-light: #e1f5fe; /* Soft sky blue */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Redefining White to be the warm light-orange (#fff3e0) */
+  --color-white: #fff3e0;
+
+  /* Mappings for slate to fit a clean, warm cream and cocoa palette */
+  --color-slate-55: #fffbf5;   /* Warm cream canvas background shade */
+  --color-slate-100: #fff3e0;  /* Soft peach border (same as white) */
+  --color-slate-150: #ffe0b2;  /* Slightly darker border separator */
+  --color-slate-200: #ffd8a6;  /* Standard border shade */
+  --color-slate-300: #d7ccc8;  /* Soft tan-brown border */
+  --color-slate-400: #bcaaa4;  /* Muted warm gray-brown */
+  --color-slate-50: #fffbf5;   /* Light warm cream canvas background */
+  --color-slate-500: #8d6e63;  /* Soft cocoa brown */
+  --color-slate-600: #6d4c41;  /* Highly legible body text cocoa */
+  --color-slate-650: #5d4037;  /* Rich chocolate text */
+  --color-slate-700: #4e342e;  /* Deep cocoa */
+  --color-slate-800: #3e2723;  /* Very deep cocoa/chocolate */
+  --color-slate-900: #271510;  /* Deep chocolate for footers/headings */
+  --color-slate-950: #1c0c08;  /* Near black cocoa */
+
+  /* Overriding blue and indigo to use the requested #4fc3f7 shade of blue */
+  --color-blue-50: #e1f5fe;
+  --color-blue-100: #b3e5fc;  /* Light background fill */
+  --color-blue-150: #81d4fa;
+  --color-blue-500: #4fc3f7;  /* Requested shade */
+  --color-blue-600: #4fc3f7;  /* Dominant light blue */
+  --color-blue-650: #0288d1;  /* High contrast text */
+  --color-blue-700: #0288d1;
+  --color-blue-800: #01579b;
+  --color-blue-900: #01579b;
+
+  --color-sky-50: #e1f5fe;
+  --color-sky-100: #b3e5fc;
+  --color-sky-500: #4fc3f7;
+  --color-sky-600: #4fc3f7;
+
+  --color-indigo-50: #e1f5fe;
+  --color-indigo-100: #b3e5fc;
+  --color-indigo-600: #4fc3f7;
+  --color-indigo-700: #0288d1;
+
+  /* Pastel overrides for teal/emerald (used by Metformin) */
+  --color-teal-50: #e0f2f1;
+  --color-teal-150: #b2dfdb;
+  --color-teal-600: #4db6ac;  /* Soft teal */
+  --color-teal-700: #00897b;
+  --color-teal-900: #004d40;
+
+  --color-emerald-500: #81c784; /* Soft emerald */
+
+  /* Pastel overrides for cyan (used by Omeprazole) */
+  --color-cyan-50: #e1f5fe;
+  --color-cyan-150: #b3e5fc;
+  --color-cyan-400: #4fc3f7;
+  --color-cyan-600: #0288d1;
+
+  /* Pastel overrides for purple (used by Pregabalin) */
+  --color-purple-50: #f3e5f5;
+  --color-purple-150: #e1bee7;
+  --color-purple-400: #b39ddb;  /* Soft purple */
+  --color-purple-600: #7e57c2;
+  --color-purple-900: #4a148c;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for premium aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff9f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffcc80;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffa726;
+}
+
+/* Fade-in animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtly pulse background gradient */
+@keyframes pulseGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gradient-pulse {
+  background-size: 200% 200%;
+  animation: pulseGradient 15s ease infinite;
+}
